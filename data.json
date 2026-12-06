@@ -86,6 +86,14 @@
     {
       "name": "VoxForge",
       "logo": null
+    },
+    {
+      "name": "Unisinos (TCC)",
+      "logo": null
+    },
+    {
+      "name": "WeKnow",
+      "logo": null
     }
   ],
   "records": [
@@ -211,6 +219,39 @@
       "year": 2026,
       "source_url": "https://mozilladatacollective.com/datasets/cmp2ggvbx00lvmp07i0xqlntr",
       "description": "VoxForge Spanish-language read-speech corpus — 23,537 utterances totaling 53 hours of audio from at least 483 volunteers, contributed since the project's launch to seed open-source ASR. Released GPL-3.0 as WAV with TSV transcripts; regional Spanish variants are present but not coded per-speaker, so the language is tagged at the coarse es level."
+    },
+    {
+      "id": 7,
+      "task": "classify",
+      "input_type": "text",
+      "output_type": "text",
+      "domain": "finance",
+      "languages": [
+        "pt-BR"
+      ],
+      "organization": "Unisinos (TCC)",
+      "license": "CC-BY-4.0",
+      "model": "sinais-fatos-relevantes-cvm",
+      "year": 2026,
+      "source_url": "https://huggingface.co/datasets/IgorCast/sinais-fatos-relevantes-cvm",
+      "description": "Sinais financeiros extraidos de 38 Fatos Relevantes da CVM (B3, ENET) por tres LLMs (Claude Sonnet, GPT-4o, Gemma): 114 lecturas con sentimiento (POSITIVO/NEUTRO/NEGATIVO/SEM_SINAL), nivel de riesgo (BAIXO/MEDIO/ALTO) y tipos de eventos corporativos. Task-first: entrada = documento FATO_RELEVANTE (texto regulatorio BR) -> salida = etiquetas de clasificacion por documento/modelo. TCC Universidad do Vale do Rio dos Sinos (Unisinos), 2026."
+    },
+    {
+      "id": 8,
+      "task": "extract",
+      "input_type": "text",
+      "output_type": "text",
+      "domain": "retail",
+      "languages": [
+        "es-CR",
+        "es-PA"
+      ],
+      "organization": "WeKnow",
+      "license": "MIT",
+      "model": "latam-real-estate-listings",
+      "year": 2026,
+      "source_url": "https://huggingface.co/datasets/weknowinc/latam-real-estate-listings",
+      "description": "12.030 listings inmobiliarios de Costa Rica (11.070) y Panama (960) con descripcion en espanol (description_md) y campos estructurados extraidos: property_type/subtype, operation_type, price/price_usd/price_per_m2_usd, built_area_m2, lot_area_m2, bedrooms, bathrooms, parking_spaces, construction_year, condition, amenities. Task-first: entrada = texto del listing -> salida = campos estructurados con verificacion humana (human_verified). v6 export 2026-11-12."
     }
   ]
 }
