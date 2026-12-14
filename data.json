@@ -86,6 +86,14 @@
     {
       "name": "VoxForge",
       "logo": null
+    },
+    {
+      "name": "Ugiat",
+      "logo": null
+    },
+    {
+      "name": "QuestoesMED PRO",
+      "logo": null
     }
   ],
   "records": [
@@ -211,6 +219,38 @@
       "year": 2026,
       "source_url": "https://mozilladatacollective.com/datasets/cmp2ggvbx00lvmp07i0xqlntr",
       "description": "VoxForge Spanish-language read-speech corpus — 23,537 utterances totaling 53 hours of audio from at least 483 volunteers, contributed since the project's launch to seed open-source ASR. Released GPL-3.0 as WAV with TSV transcripts; regional Spanish variants are present but not coded per-speaker, so the language is tagged at the coarse es level."
+    },
+    {
+      "id": 20,
+      "task": "extract",
+      "input_type": "text",
+      "output_type": "text",
+      "domain": "general",
+      "languages": [
+        "es"
+      ],
+      "organization": "Ugiat",
+      "license": "CC-BY-SA 4.0",
+      "model": "spanish-wikipedia-ner",
+      "year": 2026,
+      "source_url": "https://huggingface.co/datasets/Ugiat/spanish-wikipedia-ner",
+      "description": "Spanish Wikipedia NER: 14 entity types, silver standard (GLiNER distillation) over the wikimedia/wikipedia 2023-11 dump. train+test parquet, 100K-1M annotated entities over ~25K articles. arXiv:2311.08526."
+    },
+    {
+      "id": 21,
+      "task": "extract",
+      "input_type": "text",
+      "output_type": "text",
+      "domain": "medical",
+      "languages": [
+        "pt"
+      ],
+      "organization": "QuestoesMED PRO",
+      "license": "CC-BY-4.0",
+      "model": "gabaritos-revalida-enamed-enare",
+      "year": 2026,
+      "source_url": "https://huggingface.co/datasets/questoesmedpro/gabaritos-revalida-enamed-enare",
+      "description": "Official answer keys for Brazilian medical residency exams REVALIDA/ENAMED/ENARE (Inep/Ebserh): gabaritos.csv+json mapping each question to area/theme/topic with a link to the full question. 1K-10K rows."
     }
   ]
 }
