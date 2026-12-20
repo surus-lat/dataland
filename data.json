@@ -86,6 +86,14 @@
     {
       "name": "VoxForge",
       "logo": null
+    },
+    {
+      "name": "Ermis",
+      "logo": null
+    },
+    {
+      "name": "elifepathways",
+      "logo": null
     }
   ],
   "records": [
@@ -211,6 +219,41 @@
       "year": 2026,
       "source_url": "https://mozilladatacollective.com/datasets/cmp2ggvbx00lvmp07i0xqlntr",
       "description": "VoxForge Spanish-language read-speech corpus — 23,537 utterances totaling 53 hours of audio from at least 483 volunteers, contributed since the project's launch to seed open-source ASR. Released GPL-3.0 as WAV with TSV transcripts; regional Spanish variants are present but not coded per-speaker, so the language is tagged at the coarse es level."
+    },
+    {
+      "id": 22,
+      "task": "transcribe",
+      "input_type": "audio",
+      "output_type": "text",
+      "domain": "general",
+      "languages": [
+        "pt-BR",
+        "en"
+      ],
+      "organization": "Ermis",
+      "license": "CC-BY-4.0",
+      "model": "ermis-voice-bench",
+      "year": 2026,
+      "source_url": "https://huggingface.co/datasets/ermis-ai/ermis-voice-bench",
+      "description": "Calibrated 8 kHz telephone voice-agent benchmark for Brazilian Portuguese: 92 pt-BR + 92 en-US audio files with timestamped dialogue transcripts across 4 customer-service scenarios (URA, second call, pizzeria, appointment booking) and 3 channel conditions (clean, noisy, poor). Audio->transcript pairs."
+    },
+    {
+      "id": 23,
+      "task": "extract",
+      "input_type": "image",
+      "output_type": "text",
+      "domain": "general",
+      "languages": [
+        "pt",
+        "en",
+        "es"
+      ],
+      "organization": "elifepathways",
+      "license": "CC-BY-4.0",
+      "model": "sciencebeam-dataset-scielo-br",
+      "year": 2026,
+      "source_url": "https://huggingface.co/datasets/elifepathways/sciencebeam-dataset-scielo-br",
+      "description": "271 SciELO Brazil scientific documents as paired PDF (image) -> JATS XML (text) for document-extraction training, with per-document DOI and CC BY 4.0 licence. Splits: train 44 / val 94 / test 133."
     }
   ]
 }
