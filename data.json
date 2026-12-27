@@ -86,6 +86,14 @@
     {
       "name": "VoxForge",
       "logo": null
+    },
+    {
+      "name": "freds0",
+      "logo": null
+    },
+    {
+      "name": "JAugusto97",
+      "logo": null
     }
   ],
   "records": [
@@ -211,6 +219,39 @@
       "year": 2026,
       "source_url": "https://mozilladatacollective.com/datasets/cmp2ggvbx00lvmp07i0xqlntr",
       "description": "VoxForge Spanish-language read-speech corpus — 23,537 utterances totaling 53 hours of audio from at least 483 volunteers, contributed since the project's launch to seed open-source ASR. Released GPL-3.0 as WAV with TSV transcripts; regional Spanish variants are present but not coded per-speaker, so the language is tagged at the coarse es level."
+    },
+    {
+      "id": 24,
+      "task": "transcribe",
+      "input_type": "audio",
+      "output_type": "text",
+      "domain": "general",
+      "languages": [
+        "pt",
+        "pt-BR"
+      ],
+      "organization": "freds0",
+      "license": "CC-BY-NC-SA 4.0",
+      "model": "TAGARELA",
+      "year": 2026,
+      "source_url": "https://huggingface.co/datasets/freds0/TAGARELA",
+      "description": "8,972 hours of Brazilian and European Portuguese speech from Cem Mil podcasts: 7,111,196 train utterances (+356 test, 1,151,371 TTS) as audio -> sentence ASR pairs, 16 kHz. ICASSP 2026, arXiv 2603.15326. Non-commercial licence (CC-BY-NC-SA 4.0)."
+    },
+    {
+      "id": 25,
+      "task": "classify",
+      "input_type": "text",
+      "output_type": "text",
+      "domain": "general",
+      "languages": [
+        "pt-BR"
+      ],
+      "organization": "JAugusto97",
+      "license": "CC-BY-SA 4.0",
+      "model": "told-br",
+      "year": 2026,
+      "source_url": "https://huggingface.co/datasets/JAugusto97/told-br",
+      "description": "Original Told-BR (PUC-Rio PWC) crowdsourced toxicity corpus, pt-BR: multilabel config (6 class labels: homophobia, obscene, insult, racism, misogyny, xenophobia, 21,000 rows) and binary config (toxic/not-toxic, 16,800 train / 2,100 val / 2,100 test). text -> label(s)."
     }
   ]
 }
